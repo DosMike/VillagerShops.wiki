@@ -105,20 +105,20 @@ Both `buyPrice` and `sellPrice` can't be null!
 The amount of money a player receives for selling the amount of items specified in `item`.
 Both `buyPrice` and `sellPrice` can't be null!
 
-`String currency`
+`String currency`  
 The id or name of the currency to use for this item listing. Fallback is default currency.
 
-`Integer stock`
+`Integer stock`  
 How many single items of this type are currently socked in the stock container OR
 The size of the item stack in this listing if there's no stock for this item.
 
-`Integer maxStock`
+`Integer maxStock`  
 How much of this item can be stock up at a time, or 0 if `hasStock` is false indicating
 unlimited stock.
 
-`Boolean hasStock`
+`Boolean hasStock`  
 True if this shop has a maximum on how much single items of this type the stock container may
 hold.
 
-`ItemStack item`
+`ItemStack item`  
 A Minecraft item-stack describing the item for sale.
